@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #333;
+    margin: 0;
+}
+.encabezado {
+    background-color: #542c24;
+    color: white;
+}
+.encabezado h1 {
+    font-weight: bold;
+}
+.navbar {
+    background-color: #34201c;
+}
+.presentacion {
+    background-color: #eee4d8;
+    padding: 50px 20px;
+    border-radius: 10px;
+}
+.presentacion h2 {
+    color: #542c24;
+    margin-bottom: 20px;
+}
+.btn-gourmet {
+    background-color: #542c24;
+    color: white;
+}
+.btn-gourmet:hover {
+    background-color: #754536;
+    color: white;
+}
+.card {
+    border: none;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+.card-title {
+    color: #542c24;
+    font-weight: bold;
+}
+footer {
+    background-color: #34201c;
+    color: white;
+}
